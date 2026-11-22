@@ -13,6 +13,7 @@
 - https://alltheysm.st/models
 - https://ysmmc.cn/
 - https://ysmvip.top/
+- https://futureysm.st/
 
 
 # Important Notice
@@ -27,3 +28,4 @@
 - https://alltheysm.st/models
 - https://ysmmc.cn/
 - https://ysmvip.top/
+- https://futureysm.st/
